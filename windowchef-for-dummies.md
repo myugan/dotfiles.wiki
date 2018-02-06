@@ -1,5 +1,3 @@
-## Welcome to windowchef wiki!
-
 Tables of Contents
 ====================
 - [Introduction](#introduction)
@@ -10,6 +8,7 @@ Tables of Contents
 - [Credits](#credits)
 
 
+## Welcome to windowchef wiki!
 I created this wiki because i'm motivated by `bspwm for dummies` maybe the wiki title like another joke, hahahah. 
 
 Some people ask to windowchef user : 
