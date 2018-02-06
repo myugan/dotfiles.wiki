@@ -31,7 +31,7 @@ Installation
 
 Preparation to install windowchef from source, you must install third party for this wm and another stuff what you want maybe `wmutils`.
 
-# Dependencies
+## Dependencies
 
 Before installing, you must install some dependencies for windowchef :
 * `xcb`
@@ -45,7 +45,7 @@ On Arch-based distros :
 
 **Note: installation for linux deritative are coming soon because i just only tested on Archlinux **
 
-# Stuff
+**Stuff**
 * `sxhkd`
 * `ruler`
 
@@ -86,7 +86,7 @@ After install, we must copy example config from `windowchef`.
 Testing
 ================
 
-# Log in into windowchef!
+## Log in into windowchef!
 
 Just add this command to `.xinitrc` : 
 ```
@@ -95,7 +95,7 @@ exec windowchef -c $HOME/.config/windowchefrc
 
 You can save `windowchefrc` on any directory.
 
-# Panels
+## Panels
 Windowchef doesn't come with a bar/panel on its own. Windowchef ignores windows with the _NET_WM_WINDOW_TYPE_DOCK type. Panels can get information about the state of the window manager through ewmh properties.
 
 Tested using `lemonbar`, you can `exec` the panel on `.xinitrc` or `windowchefrc` for referense you can see [this](https://github.com/noirecat/dotfiles/blob/master/.config/windowchef/windowchefrc) or [another](https://github.com/yuune/dotfiles/blob/master/.config/windowchef/windowchefrc).
@@ -113,3 +113,4 @@ Disclaimer
 * [Linuxer Desktop Art](https://web.facebook.com/groups/linuxart/), [Eye Candy Linux](https://plus.google.com/communities/104794997718869399105) and r/unixporn.
 * And another user to sharing their dotfiles.
 
+[Back to Top](#tables-of-contents)
